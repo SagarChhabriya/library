@@ -1,10 +1,29 @@
 - http://experientiallabs.ai/
 - https://situational-awareness.ai/
+- Find the right AI tool: https://cubesites.io/
+- Fix Anything: https://www.ifixit.com/
+- MultiAgents: https://app.ashna.ai/agents, https://aiatlas.codefirsttech.ai/
+- GTA in browser: https://fiveplay.lol/
 
 - Awesome Finance
  - https://www.youtube.com/@Tony-Bell
  - https://www.youtube.com/@ModernMBA
  - https://www.youtube.com/@DefiantGatekeeper
+
+
+
+
+- Visualizers
+ - https://well-kept-secrets.vercel.app/
+ - https://designed-to-scale.vercel.app/
+ - https://learn-esp32.vercel.app/
+ - https://robotics-lab-app.vercel.app/#uno
+ - https://well-structured-queries.vercel.app/app-db/1
+ - https://spark-to-wheels.vercel.app/
+ - https://electronics-101-six.vercel.app/
+ - https://byte-sized-algorithms.vercel.app/#/big-o/1
+ - https://sysdesign.simuveda.in/ for system design
+
 
 
 ### 1. **AI & Machine Learning**
