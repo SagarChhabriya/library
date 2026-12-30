@@ -1,3 +1,5 @@
+- https://jellykit.site/
+
 - http://experientiallabs.ai/
 - https://situational-awareness.ai/
 - Find the right AI tool: https://cubesites.io/
